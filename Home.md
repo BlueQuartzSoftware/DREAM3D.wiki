@@ -10,7 +10,7 @@ Welcome to DREAM.3D, an open and modular software package that allows users to r
 DREAM3D makes the reconstruction of 3D EBSD data simple and straight forward. The development of more features is always on going and the DREAM3D development team welcomes your feed back whether you are first time user or seasoned user.
 
 
-[Acknowledgements](/Acknowledgements/)
+[Acknowledgements](wiki/Acknowledgements/)
 
 [Data Structure](DataStructure)
 
