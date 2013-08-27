@@ -1,4 +1,4 @@
-[Some Page](SomePage)
+[Some Page](Somepage.md)
 
 
-[Nested Page](Folder/NestedPage)
+[Nested Page](Folder-Nested-Page.md)
