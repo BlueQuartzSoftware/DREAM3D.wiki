@@ -2,5 +2,5 @@ This is the DREAM3D wiki. Any contributor can edit or add new pages to the wiki.
 
 
 
-[Developer Documentation](DREAM3D-developer-documentation)
+[[Developer Documentation | DREAM3D-developer-documentation]]
 
