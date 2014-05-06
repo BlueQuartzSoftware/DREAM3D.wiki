@@ -11,6 +11,8 @@
 **Threshold Objects**
 - multiple features to filter on are 'and' statements? 'or' statements? 
 
+**Align Sections (Misorientation)**
+BUG: I changed from 'cell data' to something that didn't make sense. When I switched back it still gave me a preflight error. 
 
 
 GENERAL: 
