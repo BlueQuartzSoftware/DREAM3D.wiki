@@ -29,6 +29,7 @@ BUG: In Advance Inputs, under Feature Phases, the default Attribute Matrix Selec
 
 GENERAL: 
 - Difference between 'CellData' and 'CellEnsembleData'? 
+- Why call it 'CellFeatureData?' 
 - Might be useful to label drop down menus. Ie. 'Data Container', 'Attribute Matrix' 
 - Might include an Hdf5 type viewer in D3D to see data structure
 - In 'Segment Features', I get an error saying an Attribute Matrix with the name 'CellFeatureData' already exists (which it did). Is the only way to overwrite that using the same name to not read it in by unclicking it in Read DREAM3D Data File? 
