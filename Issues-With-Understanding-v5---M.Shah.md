@@ -12,11 +12,15 @@
 - multiple features to filter on are 'and' statements? 'or' statements? 
 
 **Align Sections (Misorientation)**
+BUG: I changed from 'cell data' to something that didn't make sense. When I switched back it still gave me a preflight error. 
+
+**Minimum Size Filter** 
+BUG: In Advance Inputs, under Feature Phases, the default Attribute Matrix Selection is "CellFeatureData", and the default Data Array Selection is "Active". I can switch the Data Array selection to "Phase" even though if I look at the HDF5, "Phase" does not exist in CellFeatureData. If you toy with it a little, (change from "CellFeatureData" to "CellData" and back to "CellFeatureData", "Phase" no longer shows up as an option. 
 
 **Segment Features (Misorientation)** 
 - What does Active mean? Is it a data array describing weather each feature is active?
 
-BUG: I changed from 'cell data' to something that didn't make sense. When I switched back it still gave me a preflight error. 
+
 
 **Identify Sample** 
 - Not an intuitive name for what it does, but the documentation does clarify.
