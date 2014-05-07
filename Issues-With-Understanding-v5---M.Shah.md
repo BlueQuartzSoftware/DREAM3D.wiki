@@ -13,6 +13,9 @@
 
 **Align Sections (Misorientation)**
 
+**Segment Features (Misorientation)** 
+- What does Active mean? Is it a data array describing weather each feature is active?
+
 BUG: I changed from 'cell data' to something that didn't make sense. When I switched back it still gave me a preflight error. 
 
 **Identify Sample** 
