@@ -20,6 +20,7 @@ BUG: I changed from 'cell data' to something that didn't make sense. When I swit
 
 **Identify Sample** 
 - Not an intuitive name for what it does, but the documentation does clarify.
+- Is this supposed to reassign all 'bad voxels' that are not the outside, continuous border? It does not appear to do that in Matlab.
 
 
 GENERAL: 
