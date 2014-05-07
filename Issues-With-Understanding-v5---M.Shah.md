@@ -2,6 +2,7 @@
 - nothing under Advanced Inputs 
 
 **Read H5Ebsd File:**
+- BUG:Sometimes when I open D3D (also happens in Read D3D Data File), ReadH5ebsd does not recognize that my file exists even though the path is correct. When I rebuild, the problem disappears. Also, I can just 'select' my file and it works too. 
 - Documentation does not appear to be up to date
 - What happens if I uncheck 'Use recommended transformations'? No transformation? 
 
