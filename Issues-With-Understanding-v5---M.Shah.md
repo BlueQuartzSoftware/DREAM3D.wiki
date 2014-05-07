@@ -25,3 +25,4 @@ BUG: I changed from 'cell data' to something that didn't make sense. When I swit
 GENERAL: 
 - Difference between 'CellData' and 'CellEnsembleData'? 
 - Might be useful to label drop down menus. Ie. 'Data Container', 'Attribute Matrix' 
+- Might include an Hdf5 type viewer in D3D to see data structure
