@@ -15,6 +15,9 @@
 
 BUG: I changed from 'cell data' to something that didn't make sense. When I switched back it still gave me a preflight error. 
 
+**Identify Sample** 
+- Not an intuitive name for what it does, but the documentation does clarify.
+
 
 GENERAL: 
 - Difference between 'CellData' and 'CellEnsembleData'? 
