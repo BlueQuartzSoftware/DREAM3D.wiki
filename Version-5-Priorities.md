@@ -14,6 +14,7 @@
 + **Generate Ensemble Statistics** needs a Custom GUI developed
 + **Convert Hex Grid to Square Grid** Needs a custom GUI developed
 + Link multiple "Q_PROPERTY" to a single "Conditional" checkbox.
++ Updating favorite pipelines removes pre-flight errors
 
 
 ### M Shah ###
