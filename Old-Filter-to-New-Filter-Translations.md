@@ -1,0 +1,4 @@
+Single Threshold Cells is now Threshold Objects
+EBSD Segment Grains is now Segment Features (Misorientation)
+RenameCellArray is now Rename Attribute Array (NOTE: this one might vary depending on what you are renaming)
+C-AxisSegmentGrains is now Segment Features (C-Axis Misorientation) 
