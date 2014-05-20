@@ -7,3 +7,5 @@ RenameCellArray is now Rename Attribute Array (NOTE: this one might vary dependi
 C-AxisSegmentGrains is now Segment Features (C-Axis Misorientation) 
 
 FindGrainCentroids is now Find Feature Centroids
+
+CopyFieldArrayToCellArray is now Create Cell Array From Feature Array
