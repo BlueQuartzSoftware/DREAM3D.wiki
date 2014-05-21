@@ -9,3 +9,5 @@ C-AxisSegmentGrains is now Segment Features (C-Axis Misorientation)
 FindGrainCentroids is now Find Feature Centroids
 
 CopyFieldArrayToCellArray is now Create Cell Array From Feature Array
+
+FindGrainReferenceMisorientations is now Find Feature Reference Misorientations
