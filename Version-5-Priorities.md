@@ -4,6 +4,7 @@
 
 ### M Jackson ###
    Gui work
++ Comparison Widget does not show existing comparisons as read from a pipeline file
 + Basic Filter Inputs and Advanced Filter inputs should have different backgrounds or borders to better define them. What I would really like to do is to move the advanced onto the "basic" tab and have some sort of animation to _disclose_ the advanced when the user clicks some widget.
 + Add widget that shows current Data Container Array Layout so the user has an idea of what exists at any given point in the pipeline
 + Preflight: Only preflight starting from the filter that was changed.
