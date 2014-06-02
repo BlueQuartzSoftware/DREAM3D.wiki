@@ -15,12 +15,12 @@ from the United Stated Air Force Research Laboratories.
 
 The software contained in this project requires the following third party libraries:
 
-+ CMake (www.cmake.org) Version 2.8.12 or greater
++ CMake (www.cmake.org) Version 2.8.12.2 or greater
 + Boost (www.boost.org) Version 1.55.0 or greater
-+ Qt (www.qtsoftware.com) Version 4.8.5 ONLY. NOT Qt Version 5
++ Qt (www.qtsoftware.com) Version 4.8.6 ONLY. NOT Qt Version 5
 + Qwt (qwt.sourceforge.net) Version 5.2.2 or Greater
-+ HDF5 (www.hdfgroup.org) Version 1.8.12 or Greater
-+ Doxygen (www.stack.nl/~dimitri/doxygen/) Version 2.8.5
++ HDF5 (www.hdfgroup.org) Version 1.8.13 or Greater
++ Doxygen (www.stack.nl/~dimitri/doxygen/) Version 2.8.7
 + git (www.git-scm.org) in order to pull the code from the Repository
 
 
@@ -42,11 +42,11 @@ Compiling on these platforms is more straight forward for most of the libraries 
 The DREAM3D Developers recommend to build and install all the required libraries into a consistent directory. For example on OS X the usual location is _/Users/Shared/DREAM3D_SDK_
 
 ## CMake ##
-   You will need to install [CMake](http://www.cmake.org)  in order to configure the source codes for your operating system and compiler tools. Simply download CMake from the website and use the installer to install CMake onto your system. The minimum version of CMake that is needed is <b>Version 2.8.12</b>.
+   You will need to install [CMake](http://www.cmake.org)  in order to configure the source codes for your operating system and compiler tools. Simply download CMake from the website and use the installer to install CMake onto your system. The minimum version of CMake that is needed is <b>Version 2.8.12.2</b>.
 
 
 ## HDF5 ##
-The minimal version needed is HDF5 Version 1.8.12  and can be downloaded from [www.hdfgroup.org](www.hdfgroup.org)
+The minimal version needed is HDF5 Version 1.8.13  and can be downloaded from [www.hdfgroup.org](www.hdfgroup.org)
   Download and compile HDF5 and install on your system somewhere. We recommend using the CMake build system on *ALL* platforms.
 
 
@@ -54,7 +54,7 @@ The minimal version needed is HDF5 Version 1.8.12  and can be downloaded from [w
 One should use a minimum version of 1.55.0 in order to compile the source
 codes. One can download the boost sources from www.boost.org. On all platforms the
 user should strive to compile boost as static libraries with dynamic linkage to
-the C and C++ standard libraries.
+the C and C++ standard libraries. **OS X Mavericks will require a newer version of boost. You may be required to download directly from Boost Git repository. When boost version 1.56 is released this should not be required any longer.**
 This can be accomplished using the following scheme.
 
 1: First download or otherwise compile and install bjam which comes with the Boost
@@ -84,10 +84,10 @@ like Systems. This also assumes that bjam is already compiled and ready to go.
 
 ## Qt ##
 Typically the latest version of Qt is compatible with the code although for reference the
-development code was written using Qt version 4.8.5 where Qt Version 4.8.5 is current
+development code was written using Qt version 4.8.6 where Qt Version 4.8.6 is current
 as of this writing.
 
-Download the source code for [Qt](http://www.qt-project.org). Be sure to download Qt version 4.8.x. DREAM3D version 4.x does *NOT* work with Qt 5.x.
+Download the source code for [Qt](http://www.qt-project.org). Be sure to download Qt version 4.8.6. DREAM3D version 4.x does *NOT* work with Qt 5.x.
 
 Uncompress the source codes and open either <b>Terminal.app</b> on OS X, an <b>XTerm</b> on Linux
 or a *Visual Studio Command Prompt* on Windows. Change directories into the top
@@ -98,7 +98,7 @@ operating system.
   You should locate the Qt source code directory in its FINAL
 location on your file system including any naming of the top level directory. For
 instance on the development system the Qt libraries are compiled into
-C:\Developer\i386\Qt-4.8.5 for the 32 bit version and C:\Developer\x64\Qt-4.8.5
+C:\Developer\i386\Qt-4.8.6 for the 32 bit version and C:\Developer\x64\Qt-4.8.6
 for the 64 bit version.
 ### WINDOWS SPECIAL NOTE II ###
  In order to compile a 64 bit version of Qt you MUST be
