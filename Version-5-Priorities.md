@@ -13,6 +13,13 @@
 + Update the remaining Synthetic Files that are used in the prebuilt pipelines
 + **Convert Hex Grid to Square Grid** Needs a custom GUI developed
 + Updating favorite pipelines removes pre-flight errors
++ Remove Menu items from the "Pipeline" menu that are not implemented
++ Implement Copy/Paste of a filter in the Pipeline View.
++ Highlight the filter Widget when there are errors or warnings instead of border color.
++ Highlight or mark the individual filter widgets on the input widget if they need to be set.
++ Highlight or mark the "Advanced" "gear" icon or pulse it when there are issues that the user needs to address.
++ Create a much improved searching functionality for finding filters based on Name, Human Label, Filter Parameters.
++ Implement QAssistant as "DREAM3D Assistant" to allow users to search the documentation.
 
 ** Completed **
 + Basic Filter Inputs and Advanced Filter inputs should have different backgrounds or borders to better define them. What I would really like to do is to move the advanced onto the "basic" tab and have some sort of animation to _disclose_ the advanced when the user clicks some widget.
