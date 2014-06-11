@@ -1,4 +1,4 @@
-# Compiling DREAM3D #
+# Compiling DREAM3D Version 4#
 
 # Acknowledgements #
 This toolkit was developed under United States Air Force Contract FA8650-07-D-5800.
@@ -18,9 +18,9 @@ The software contained in this project requires the following third party librar
 + CMake (www.cmake.org) Version 2.8.12.2 or greater
 + Boost (www.boost.org) Version 1.55.0 or greater
 + Qt (www.qtsoftware.com) Version 4.8.6 ONLY. NOT Qt Version 5
-+ Qwt (qwt.sourceforge.net) Version 5.2.2 or Greater
++ Qwt (qwt.sourceforge.net) Version 5.2.2 ONLY
 + HDF5 (www.hdfgroup.org) Version 1.8.13 or Greater
-+ Doxygen (www.stack.nl/~dimitri/doxygen/) Version 2.8.7
++ Doxygen (www.stack.nl/~dimitri/doxygen/) Version 1.8.7
 + git (www.git-scm.org) in order to pull the code from the Repository
 
 
