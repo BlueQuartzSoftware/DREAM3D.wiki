@@ -11,7 +11,6 @@
 + When a pipeline is being read from disk, any filter with an "input/output" file or path should pop up a dialog to the user to verify those paths or allow them to pick a new one.
 + Add an actual "Preferences/Settings" dialog that allows the user to set things like where the Favorites are stored, where the Prebuilts are, when to check for updates and other things like that.
 + Update the remaining Synthetic Files that are used in the prebuilt pipelines
-+ **Convert Hex Grid to Square Grid** Needs a custom GUI developed
 + Updating favorite pipelines removes pre-flight errors
 + Remove Menu items from the "Pipeline" menu that are not implemented
 + Implement Copy/Paste of a filter in the Pipeline View.
@@ -25,6 +24,7 @@
 + Basic Filter Inputs and Advanced Filter inputs should have different backgrounds or borders to better define them. What I would really like to do is to move the advanced onto the "basic" tab and have some sort of animation to _disclose_ the advanced when the user clicks some widget.
 + **Generate Ensemble Statistics** needs a Custom GUI developed
 + Link multiple "Q_PROPERTY" to a single "Conditional" checkbox.
++ **Convert Hex Grid to Square Grid** Needs a custom GUI developed
 
 ### M Shah ###
 
