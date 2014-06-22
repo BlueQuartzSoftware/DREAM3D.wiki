@@ -4,10 +4,13 @@
 
 ### M Jackson ###
    Gui work to do
+
 ** Need to do **
+
  These items have been moved to the bug tracker.
 
 ** Completed **
+
 + Basic Filter Inputs and Advanced Filter inputs should have different backgrounds or borders to better define them. What I would really like to do is to move the advanced onto the "basic" tab and have some sort of animation to _disclose_ the advanced when the user clicks some widget.
 + **Generate Ensemble Statistics** needs a Custom GUI developed
 + Link multiple "Q_PROPERTY" to a single "Conditional" checkbox.
