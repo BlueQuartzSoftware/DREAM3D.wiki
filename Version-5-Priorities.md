@@ -14,7 +14,6 @@
 + Updating favorite pipelines removes pre-flight errors
 + Remove Menu items from the "Pipeline" menu that are not implemented
 + Implement Copy/Paste of a filter in the Pipeline View.
-+ Highlight the filter Widget when there are errors or warnings instead of border color.
 + Highlight or mark the individual filter widgets on the input widget if they need to be set.
 + Highlight or mark the "Advanced" "gear" icon or pulse it when there are issues that the user needs to address.
 + Create a much improved searching functionality for finding filters based on Name, Human Label, Filter Parameters.
@@ -25,9 +24,11 @@
 + **Generate Ensemble Statistics** needs a Custom GUI developed
 + Link multiple "Q_PROPERTY" to a single "Conditional" checkbox.
 + **Convert Hex Grid to Square Grid** Needs a custom GUI developed
++ Highlight the filter Widget when there are errors or warnings instead of border color.
+
 
 ### M Shah ###
-
++ Test all the Workshop Pipelines
 
 ## Everyone ##
 + Update documentation for all the filters.
