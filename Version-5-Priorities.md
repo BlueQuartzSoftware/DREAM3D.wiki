@@ -10,8 +10,9 @@
 + Show array information in the GUI for each Data Array
 + When a pipeline is being read from disk, any filter with an "input/output" file or path should pop up a dialog to the user to verify those paths or allow them to pick a new one.
 + Add an actual "Preferences/Settings" dialog that allows the user to set things like where the Favorites are stored, where the Prebuilts are, when to check for updates and other things like that.
-+ Update the remaining Synthetic Files that are used in the prebuilt pipelines
-+ Updating favorite pipelines removes pre-flight errors
++ Remove GUI functionality that is not working such as menu items
+
+
 + Remove Menu items from the "Pipeline" menu that are not implemented
 + Implement Copy/Paste of a filter in the Pipeline View.
 + Highlight or mark the individual filter widgets on the input widget if they need to be set.
@@ -25,10 +26,12 @@
 + Link multiple "Q_PROPERTY" to a single "Conditional" checkbox.
 + **Convert Hex Grid to Square Grid** Needs a custom GUI developed
 + Highlight the filter Widget when there are errors or warnings instead of border color.
-
++ Updating favorite pipelines removes pre-flight errors
 
 ### M Shah ###
 + Test all the Workshop Pipelines
++ Update the remaining Synthetic Files that are used in the prebuilt pipelines
+
 
 ## Everyone ##
 + Update documentation for all the filters.
