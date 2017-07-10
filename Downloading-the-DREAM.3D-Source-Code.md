@@ -11,7 +11,9 @@ These prerequisites need to be completed before the source code for DREAM.3D is 
 If you have already fulfilled all of these prerequisites, skip to the [Downloading the Source Code](#downloading_src_code) section.
 
 <a name="compiler_suite">
+
 ### Install a Compiler Suite ###
+
 </a>
 
 A compatible compiler needs to be installed on your system to be able to build DREAM.3D.
@@ -19,7 +21,9 @@ A compatible compiler needs to be installed on your system to be able to build D
 For more information, please visit [Installing a Compiler Suite](@ref compiler_suite).
 
 <a name="downloading_src_code">
+
 ## Downloading the Source Code ##
+
 </a>
 
 DREAM.3D is publicly available on Github, and can be downloaded using [Git](http://www.git-scm.org). The user is strongly encouraged to use a GUI based Git tool such as [SourceTree](http://www.sourcetreeapp.com) in order to manage cloning all four (4) source archives.
@@ -108,4 +112,4 @@ DREAM.3D is publicly available on Github, and can be downloaded using [Git](http
 ---
 **Next Page**: [Installing the DREAM.3D SDK](@ref sdk_install).
 
-**Previous Page**: [Installing a Compiler Suite](@ref compiler_suite).
+**Previous Page**: [Installing a Compiler Suite](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Installing-a-Compiler-Suite).
