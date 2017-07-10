@@ -1,6 +1,3 @@
-Configuring and Building DREAM.3D (OS X)
-========
-
 <a name="prerequisites">
 
 ## Prerequisites ##
