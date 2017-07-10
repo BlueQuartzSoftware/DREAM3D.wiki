@@ -81,7 +81,7 @@ We will use the DevHelper tool to create a new filter.
 
 6. Launch the DevHelper executable inside the **Bin** folder of your DREAM.3D Release build directory.  For **Windows**, this is located at *C:\\Users\\[YOUR-USER-DIRECTORY]\\Workspace\\Builds\\DREAM3D-Build\\Release\\Bin\\DevHelper.exe*.  For **OS X**, this is at */Users/[YOUR-HOME-DIRECTORY]/Workspace/Builds/DREAM3D-Build/Release/Bin/DevHelper.app*
 
-7. If you already have an **existing** plugin that you wish to store the new filter in, skip to [Step 11](#step_11).
+7. If you already have an **existing** plugin that you wish to store the new filter in, skip to Step 11.
 
 8. To create a new plugin, we are going to use the **PluginMaker** tab in the DevHelper interface.  Set the **Plugin Name** field to the name of the new plugin.  Set the **Output Dir** field to the **DREAM3D_Plugins** directory that was created in Step 1.
 ![](Images/devhelper1.png)
@@ -91,9 +91,7 @@ We will use the DevHelper tool to create a new filter.
 
 10. Press the **Generate** button to generate the plugin into the **DREAM3D_Plugins** directory.
 
-<a name="step_11">
-
-11. </a> Click on the **FilterMaker** tab.  This is the section of the interface that allows us to generate a filter.
+11. Click on the **FilterMaker** tab.  This is the section of the interface that allows us to generate a filter.
 
 12. Set the **Filter Name** field to the name of the new filter.  Set the **Plugin Directory** field to the top-level directory of the plugin that you wish to store the new filter in.
 
