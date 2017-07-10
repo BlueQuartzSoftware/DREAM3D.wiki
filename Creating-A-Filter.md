@@ -103,8 +103,8 @@ We will use the DevHelper tool to create a new filter.
 
 
 ---
-**Previous Page (Windows)**: [Configuring and Building DREAM.3D on Windows](@ref windows_configure_and_build_dream3d).
+**Previous Page**: [Configuring and Building DREAM.3D (Windows)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Windows)).
 
-**Previous Page (OS X)**: [Configuring and Building DREAM.3D on Mac OS X](@ref osx_configure_and_build_dream3d).
+**Previous Page**: [Configuring and Building DREAM.3D (OS X)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(OS-X)).
 
-**Previous Page (Linux)**: [Configuring and Building DREAM.3D on Linux](@ref linux_configure_and_build_dream3d).
+**Previous Page**: [Configuring and Building DREAM.3D (Linux)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Linux)).
