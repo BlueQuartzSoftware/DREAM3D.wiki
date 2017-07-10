@@ -1,7 +1,10 @@
 Creating A Filter {#creating_a_filter}
 =========
+
 <a name="prerequisites">
+
 ## Prerequisites ##
+
 </a>
 
 These prerequisites will get your system set up with a DREAM.3D SDK and compiling DREAM.3D.
@@ -17,7 +20,9 @@ A compatible compiler needs to be installed on your system to be able to build D
 For more information, please visit [Installing a Compiler Suite](@ref compiler_suite).
 
 <a name="downloading_dream3d">
+
 ### Download the Source Code for DREAM.3D ###
+
 </a>
 
 The source code for DREAM.3D must be downloaded using Git.
@@ -25,7 +30,9 @@ The source code for DREAM.3D must be downloaded using Git.
 For more information, please visit [Downloading the Source Code for DREAM.3D](@ref source_download).
 
 <a name="installing_sdk">
+
 ### Install the DREAM.3D SDK ###
+
 </a>
 
 Developers of DREAM.3D must use the Superbuild build system to install a DREAM.3D SDK.
@@ -33,7 +40,9 @@ Developers of DREAM.3D must use the Superbuild build system to install a DREAM.3
 For more information, please visit [Installing the DREAM.3D SDK](@ref sdk_install).
 
 <a name="configure_and_build_dream3d">
+
 ### Configure and Build DREAM.3D ###
+
 </a>
 
 DREAM.3D needs to be configured with CMake and compiled on your system so that the DevHelper tool can be used to create a filter.
