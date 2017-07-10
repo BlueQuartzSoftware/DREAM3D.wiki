@@ -1,6 +1,9 @@
-# Downloading the Source Code for DREAM.3D # {#source_download}
+# Downloading the DREAM.3D Source Code #
+
 <a name="prerequisites">
+
 ## Prerequisites ##
+
 </a>
 
 These prerequisites need to be completed before the source code for DREAM.3D is downloaded.
