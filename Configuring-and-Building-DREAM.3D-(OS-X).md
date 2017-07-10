@@ -26,7 +26,7 @@ For more information, please visit [Installing a Compiler Suite](https://github.
 
 The source code for DREAM.3D must be downloaded using Git.
 
-For more information, please visit [Downloading the Source Code for DREAM.3D](@ref source_download).
+For more information, please visit [Downloading the DREAM.3D Source Code](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Downloading-the-DREAM.3D-Source-Code).
 
 <a name="installing_sdk">
 
