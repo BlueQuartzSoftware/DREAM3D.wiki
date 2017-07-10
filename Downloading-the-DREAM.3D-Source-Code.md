@@ -116,4 +116,8 @@ DREAM.3D is publicly available on Github, and can be downloaded using [Git](http
 
 **Next Page (Linux)**: [Configuring and Building DREAM.3D (Linux)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Linux)).
 
-**Previous Page**: [Downloading the DREAM.3D Source Code](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Downloading-the-DREAM.3D-Source-Code#downloading_src_code).
+**Previous Page (Windows)**: [Making an SDK (Windows)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Windows)).
+
+**Previous Page (OS X)**: [Making an SDK (OS X)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(OS-X)).
+
+**Previous Page (Linux)**: [Making an SDK (Linux)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Linux)).
