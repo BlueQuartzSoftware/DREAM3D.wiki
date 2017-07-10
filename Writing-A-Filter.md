@@ -78,7 +78,9 @@ SIMPL_NEW_DA_SELECTION_FP's additional parameter, *RequirementType*, determines 
 The order that the filter parameters are pushed into the FilterParameterVector determines the order that they appear in the DREAM.3D user interface.
 
 <a name="preflight">
+
 ### preflight() ###
+
 </a>
 
 DREAM.3D uses a process called **preflight** to check its current pipeline for errors and warnings whenever any of the filters or values in the current pipeline have changed.  The **preflight** process analyzes the current pipeline for setup errors and other mistakes before the user is given the option to execute the pipeline.
