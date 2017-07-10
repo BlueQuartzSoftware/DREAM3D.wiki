@@ -56,7 +56,9 @@ For more information, please visit:
 **Linux** - [Configuring and Building DREAM.3D on Linux](@ref linux_configure_and_build_dream3d).
 
 <a name="creating_a_filter">
+
 ## Using DevHelper to Create a Filter ##
+
 </a>
 
 DREAM.3D includes a tool called DevHelper that will automatically generate the required skeleton code for new plugins and filters that are compatible with DREAM.3D.
