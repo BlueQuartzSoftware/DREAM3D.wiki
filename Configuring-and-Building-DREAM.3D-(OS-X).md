@@ -125,6 +125,6 @@ Navigate to the DREAM3D directory, make a build directory, and navigate into you
 Once you have configured DREAM.3D, simply build DREAM.3D in your preferred IDE, or open the Terminal app and build DREAM.3D without an IDE.
 
 ---
-**Next Page**: [Creating a Filter](@ref creating_a_filter).
+**Next Page**: [Creating a Filter](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Creating-A-Filter).
 
 **Previous Page**: [Installing the DREAM.3D SDK](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Installing-the-DREAM.3D-SDK).
