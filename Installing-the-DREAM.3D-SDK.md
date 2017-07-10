@@ -114,7 +114,7 @@ DREAM.3D depends on several 3rd party libraries to be installed and ready to lin
 ---
 **Next Page (Windows)**: [Configuring and Building DREAM.3D (Windows)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Windows)).
 
-**Next Page (OS X)**: [Configuring and Building DREAM.3D (OS X)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Mac-OS-X)).
+**Next Page (OS X)**: [Configuring and Building DREAM.3D (OS X)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(OS-X)).
 
 **Next Page (Linux)**: [Configuring and Building DREAM.3D (Linux)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Linux)).
 
