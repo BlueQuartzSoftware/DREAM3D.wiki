@@ -110,6 +110,10 @@ DREAM.3D is publicly available on Github, and can be downloaded using [Git](http
     /home/[*YOUR-HOME-DIRECTORY*]/Workspace/SIMPLView
 
 ---
-**Next Page**: [Installing the DREAM.3D SDK](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Installing-the-DREAM.3D-SDK).
+**Next Page (Windows)**: [Configuring and Building DREAM.3D (Windows)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Windows)).
 
-**Previous Page**: [Installing a Compiler Suite](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Installing-a-Compiler-Suite).
+**Next Page (OS X)**: [Configuring and Building DREAM.3D (OS X)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(OS-X)).
+
+**Next Page (Linux)**: [Configuring and Building DREAM.3D (Linux)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Linux)).
+
+**Previous Page**: [Downloading the DREAM.3D Source Code](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Downloading-the-DREAM.3D-Source-Code#downloading_src_code).
