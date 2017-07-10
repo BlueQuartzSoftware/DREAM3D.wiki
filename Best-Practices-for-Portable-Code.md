@@ -1,6 +1,3 @@
-Best Practices for Portable Code
-========
-
 # Source Code Line Endings #
  All source code line endings should be in "Unix" style "\n". Every text editor understands these line endings on every platform **except** the "Notepad" application on Windows.
 
