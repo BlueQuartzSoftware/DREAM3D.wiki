@@ -1,6 +1,3 @@
-How To Use DREAM3DSuperbuild To Build A DREAM3D SDK (Linux)
-===============
-
 ## Procedure ##
 
 DREAM.3D should compile under GCC 4.8 or newer but Clang 3.8 is used for development.
