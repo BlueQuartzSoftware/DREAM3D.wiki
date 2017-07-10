@@ -1,6 +1,3 @@
-Creating A Filter
-=========
-
 <a name="prerequisites">
 
 ## Prerequisites ##
