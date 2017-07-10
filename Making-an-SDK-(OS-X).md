@@ -1,6 +1,3 @@
-How To Use DREAM3DSuperbuild To Build A DREAM.3D SDK (Mac OS X)
-===============
-
 ## Procedure ##
 
 #### Basic Setup ####
