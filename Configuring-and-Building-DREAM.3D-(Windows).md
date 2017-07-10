@@ -82,7 +82,7 @@ Make sure **Use default native compilers** is checked.
 8. When the configuration is finished, make sure that **CMAKE_BUILD_TYPE** is set to *Debug*.
 
 9. Press the **Configure** button in CMake again.  You may need to click **Configure** a few times until all the red highlights are gone.
-![](Images/cmake_after_config.png)
+![](Images/Win_cmake_after_config.png)
 
 10. Press the **Generate** button in CMake to generate the build files.
 
