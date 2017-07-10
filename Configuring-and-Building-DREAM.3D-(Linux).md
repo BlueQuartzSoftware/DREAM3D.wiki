@@ -37,7 +37,7 @@ For more information, please visit [Downloading the DREAM.3D Source Code](https:
 
 Developers of DREAM.3D must use the Superbuild build system to install a DREAM.3D SDK.
 
-For more information, please visit [Installing the DREAM.3D SDK](@ref sdk_install).
+For more information, please visit [Making an SDK](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Linux)).
 
 <a name="cmake_config">
 
