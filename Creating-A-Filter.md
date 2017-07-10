@@ -93,11 +93,7 @@ We will use the DevHelper tool to create a new filter.
 
 <a name="step_11">
 
-11.
-
-</a> 
-
-Click on the **FilterMaker** tab.  This is the section of the interface that allows us to generate a filter.
+11. </a> Click on the **FilterMaker** tab.  This is the section of the interface that allows us to generate a filter.
 
 12. Set the **Filter Name** field to the name of the new filter.  Set the **Plugin Directory** field to the top-level directory of the plugin that you wish to store the new filter in.
 
