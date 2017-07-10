@@ -1,6 +1,3 @@
-Configuring and Building DREAM.3D (Linux)
-========
-
 <a name="prerequisites">
 
 ## Prerequisites ##
