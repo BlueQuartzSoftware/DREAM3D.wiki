@@ -49,4 +49,4 @@ DREAM.3D and its libraries are compiled as a 64 bit application on all operating
 32-bit support has been removed and is no longer under active development. Assumptions are made during the development process that the application is running as a 64 bit application.
 
 ---
-**Next Page**: [Downloading the Source Code for DREAM.3D](@ref source_download).
+**Next Page**: [Downloading the Source Code for DREAM.3D](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Downloading-the-DREAM.3D-Source-Code#downloading_src_code).
