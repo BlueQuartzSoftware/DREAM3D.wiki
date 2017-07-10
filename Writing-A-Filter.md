@@ -108,7 +108,9 @@ The **setInPreflight(false)** function marks the filter as no longer "in preflig
 Example 3 shows the necessary preflight code that should be written in every filter; developers can add extra code to the **preflight()** function if they wish.
 
 <a name="dataCheck">
+
 ### dataCheck() ###
+
 </a>
 
 The **dataCheck()** function is the section where the filter's developer can write all the sanity checks for the filter to make sure that the filter will run smoothly and without errors.  These checks will be executed when preflight runs on the filter, and errors and warnings will appear if any of the checks fail.
