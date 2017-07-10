@@ -1,8 +1,10 @@
-Installing the DREAM.3D SDK {#sdk_install}
+Installing the DREAM.3D SDK
 ========
 
 <a name="prerequisites">
+
 ## Prerequisites ##
+
 </a>
 
 These prerequisites need to be completed before installing the DREAM.3D SDK.
@@ -10,7 +12,9 @@ These prerequisites need to be completed before installing the DREAM.3D SDK.
 If you have already fulfilled all of these prerequisites, skip to the [Install the DREAM.3D SDK](#install_sdk) section.
 
 <a name="compiler_suite">
+
 ### Install a Compiler Suite ###
+
 </a>
 
 A compatible compiler needs to be installed on your system to be able to build DREAM.3D.
@@ -77,7 +81,9 @@ After downloading, open the Help documentation inside the Superbuild's directory
 
 
 <a name="downloading_dream3d">
+
 ### Download the Source Code for DREAM.3D ###
+
 </a>
 
 The source code for DREAM.3D must be downloaded using Git.
