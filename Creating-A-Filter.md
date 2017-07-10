@@ -9,7 +9,9 @@ These prerequisites will get your system set up with a DREAM.3D SDK and compilin
 If you have already fulfilled all of these prerequisites, skip to the [Using DevHelper to Create a Filter](#creating_a_filter) section.
 
 <a name="compiler_suite">
+
 ### Install a Compiler Suite ###
+
 </a>
 
 A compatible compiler needs to be installed on your system to be able to build DREAM.3D.
