@@ -127,4 +127,4 @@ Once you have configured DREAM.3D, simply build DREAM.3D in your preferred IDE, 
 ---
 **Next Page**: [Creating a Filter](@ref creating_a_filter).
 
-**Previous Page**: [Installing the DREAM.3D SDK](@ref sdk_install).
+**Previous Page**: [Installing the DREAM.3D SDK](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Installing-the-DREAM.3D-SDK).
