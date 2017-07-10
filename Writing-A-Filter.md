@@ -1,6 +1,3 @@
-Writing A Filter
-========
-
 Developers can write new filters for DREAM.3D to accomplish their own objectives.  There are several major functions that every new filter must implement to work with DREAM.3D's filter interface.
 
 A DREAM.3D filter's major functions are [setupFilterParameters()](#setupFilterParameters), [preflight()](#preflight), [dataCheck()](#dataCheck), [execute()](#execute), and [Getter Functions](#getterfunctions)
