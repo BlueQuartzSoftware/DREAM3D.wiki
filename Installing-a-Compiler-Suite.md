@@ -1,5 +1,3 @@
-# Installing a Compiler Suite #
-
 ## Minimum Supported Compiler Versions ##
 
 DREAM.3D is written in C\++ and the developers utilize features from the C\+\+11 specification.
