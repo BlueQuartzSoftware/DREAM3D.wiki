@@ -6,8 +6,11 @@ Developers can write new filters for DREAM.3D to accomplish their own objectives
 A DREAM.3D filter's major functions are [setupFilterParameters()](#setupFilterParameters), [preflight()](#preflight), [dataCheck()](#dataCheck), [execute()](#execute), and [Getter Functions](#getterfunctions)
 
 ## Major Functions ##
+
 <a name="setupFilterParameters">
+
 ### setupFilterParameters() ###
+
 </a>
 
 **setupFilterParameters()** is where the filter instantiates its filter parameters.  Filter parameters are used as a way to set values into properties either in the DREAM.3D user interface or some other algorithm.  To learn more about filter parameters and the different available types, see [Filter Parameters](#filterparameters).
@@ -120,13 +123,17 @@ Some examples of common sanity checks:
 
 
 <a name="execute">
+
 ### execute() ###
+
 </a>
 
 The **execute()** function runs when the user actually starts the pipeline.  This function contains the code that actually accomplishes the filter's intended objective.
 
 <a name="getterfunctions">
+
 ### Getter Functions ###
+
 </a>
 
 
