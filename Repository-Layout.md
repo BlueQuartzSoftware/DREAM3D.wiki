@@ -1,6 +1,6 @@
 # Repository Layout #
 
-The DREAM.3D project is organized into three separate repositories. These repositories are hosted at [GitHub.com/bluequartzsoftware](http://www.github.com/bluequartzsoftware). The repositories are the following:
+The DREAM.3D project is organized into four separate repositories. These repositories are hosted at [GitHub.com/bluequartzsoftware](http://www.github.com/bluequartzsoftware). The repositories are the following:
 
 + CMP
 + SIMPL
