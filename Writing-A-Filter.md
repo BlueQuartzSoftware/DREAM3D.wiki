@@ -10,7 +10,7 @@ A DREAM.3D filter's major functions are [setupFilterParameters()](#setupFilterPa
 
 </a>
 
-**setupFilterParameters()** is where the filter instantiates its filter parameters.  Filter parameters are used as a way to set values into properties either in the DREAM.3D user interface or some other algorithm.  To learn more about filter parameters and the different available types, see [Filter Parameters](#filterparameters).
+**setupFilterParameters()** is where the filter instantiates its filter parameters.  Filter parameters are used as a way to set values into properties either in the DREAM.3D user interface or some other algorithm.
 
 All filter parameters that are instantiated in this method are stored in a FilterParameterVector, and then set into the filter's *FilterParameters* property.
 
