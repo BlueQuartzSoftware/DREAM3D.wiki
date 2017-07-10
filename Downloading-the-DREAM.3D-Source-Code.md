@@ -1,5 +1,3 @@
-# Downloading the DREAM.3D Source Code #
-
 <a name="prerequisites">
 
 ## Prerequisites ##
