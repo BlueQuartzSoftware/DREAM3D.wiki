@@ -1,4 +1,8 @@
-<a name="prerequisites"> ## Prerequisites ## </a>
+<a name="prerequisites">
+
+## Prerequisites ##
+
+</a>
 
 These prerequisites need to be completed before configuring and building DREAM.3D.
 
