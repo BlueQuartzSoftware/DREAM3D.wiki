@@ -92,6 +92,6 @@ Make sure **Use default native compilers** is checked.
 Once you have configured DREAM.3D, simply build DREAM.3D in your preferred IDE, or open the Windows Command Line and build DREAM.3D without an IDE.
 
 ---
-**Next Page**: [Creating a Filter](@ref creating_a_filter).
+**Next Page**: [Creating a Filter](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Creating-A-Filter).
 
 **Previous Page**: [Installing the DREAM.3D SDK](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Installing-the-DREAM.3D-SDK).
