@@ -49,8 +49,8 @@ DREAM.3D and its libraries are compiled as a 64 bit application on all operating
 32-bit support has been removed and is no longer under active development. Assumptions are made during the development process that the application is running as a 64 bit application.
 
 ---
-**Next Page (Windows)**: [Making an SDK (Windows)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Windows)).
+**Next Page (Windows)**: [Making an SDK (Windows)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Windows)).
 
-**Next Page (OS X)**: [Making an SDK (OS X)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(OS-X)).
+**Next Page (OS X)**: [Making an SDK (OS X)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(OS-X)).
 
-**Next Page (Linux)**: [Making an SDK (Linux)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Linux)).
+**Next Page (Linux)**: [Making an SDK (Linux)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Linux)).
