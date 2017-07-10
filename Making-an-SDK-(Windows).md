@@ -1,6 +1,3 @@
-How To Use DREAM3DSuperbuild To Build A DREAM3D SDK (Windows 8.1/10)
-===============
-
 ## Requirements ##
 
 + This tutorial uses Visual Studio to build an SDK from DREAM3DSuperbuild.  Ensure you have the proper Version of Visual Studio installed.  Versions 2013 and 2015 are supported in this release and should be usable.  Both the **Pro** and **Community** versions will work. The **Express** version of 2013 is known to work but not extensively tested.
