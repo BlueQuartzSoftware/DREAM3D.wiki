@@ -17,7 +17,7 @@ If you have already fulfilled all of these prerequisites, skip to the [Setting U
 
 A compatible compiler needs to be installed on your system to be able to build DREAM.3D.
 
-For more information, please visit [Installing a Compiler Suite](@ref compiler_suite).
+For more information, please visit [Installing a Compiler Suite](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Installing-a-Compiler-Suite).
 
 <a name="downloading_dream3d">
 
