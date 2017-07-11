@@ -16,7 +16,7 @@ If you have already fulfilled all of these prerequisites, skip to the [Using Dev
 
 A compatible compiler needs to be installed on your system to be able to build DREAM.3D.
 
-For more information, please visit [Installing a Compiler Suite](@ref compiler_suite).
+For more information, please visit [Installing a Compiler Suite](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Installing-a-Compiler-Suite).
 
 <a name="downloading_dream3d">
 
@@ -26,7 +26,7 @@ For more information, please visit [Installing a Compiler Suite](@ref compiler_s
 
 The source code for DREAM.3D must be downloaded using Git.
 
-For more information, please visit [Downloading the Source Code for DREAM.3D](@ref source_download).
+For more information, please visit [Downloading the Source Code for DREAM.3D](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Downloading-the-DREAM.3D-Source-Code).
 
 <a name="installing_sdk">
 
@@ -36,7 +36,12 @@ For more information, please visit [Downloading the Source Code for DREAM.3D](@r
 
 Developers of DREAM.3D must use the Superbuild build system to install a DREAM.3D SDK.
 
-For more information, please visit [Installing the DREAM.3D SDK](@ref sdk_install).
+For more information, please visit:
+[Making an SDK (Windows)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Windows))
+or
+[Making an SDK (OS X)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(OS-X))
+or
+[Making an SDK (Linux)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Linux))
 
 <a name="configure_and_build_dream3d">
 
