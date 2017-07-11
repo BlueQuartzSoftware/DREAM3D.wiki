@@ -36,7 +36,7 @@ For more information, please visit [Downloading the Source Code for DREAM.3D](ht
 
 Developers of DREAM.3D must use the Superbuild build system to install a DREAM.3D SDK.
 
-For more information, please visit:
+For more information, please visit
 [Making an SDK (Windows)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Windows))
 or
 [Making an SDK (OS X)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(OS-X))
