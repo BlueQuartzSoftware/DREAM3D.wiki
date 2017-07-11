@@ -1,3 +1,13 @@
+<a name="prerequisites">
+
+## Prerequisites ##
+
+</a>
+
+These prerequisites need to be completed before the source code for DREAM.3D is downloaded.
+
+If you have already fulfilled all of these prerequisites, skip to the [Procedure](#procedure) section.
+
 <a name="compiler_suite">
 
 ### Install a Compiler Suite ###
