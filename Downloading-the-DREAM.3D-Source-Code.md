@@ -8,15 +8,11 @@ These prerequisites need to be completed before the source code for DREAM.3D is 
 
 If you have already fulfilled all of these prerequisites, skip to the [Downloading the Source Code](#downloading_src_code) section.
 
-<a name="compiler_suite">
+### Install Git ###
 
-### Install a Compiler Suite ###
+Git needs to be installed on your system to be able to clone repositories from Github.
 
-</a>
-
-A compatible compiler needs to be installed on your system to be able to build DREAM.3D.
-
-For more information, please visit [Installing a Compiler Suite](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Installing-a-Compiler-Suite).
+To install Git, please visit the [Git website](https://git-scm.com/downloads).
 
 <a name="downloading_src_code">
 
