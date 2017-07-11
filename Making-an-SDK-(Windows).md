@@ -1,3 +1,19 @@
+<a name="prerequisites">
+
+## Prerequisites ##
+
+</a>
+
+These prerequisites need to be completed before the source code for DREAM.3D is downloaded.
+
+If you have already fulfilled all of these prerequisites, skip to the [Downloading the Source Code](#downloading_src_code) section.
+
+### Install Git ###
+
+Git needs to be installed on your system to be able to clone repositories from Github.
+
+To install Git, please visit the [Git website](https://git-scm.com/downloads).
+
 ## Requirements ##
 
 + This tutorial uses Visual Studio to build an SDK from DREAM3DSuperbuild.  Ensure you have the proper Version of Visual Studio installed.  Versions 2013 and 2015 are supported in this release and should be usable.  Both the **Pro** and **Community** versions will work. The **Express** version of 2013 is known to work but not extensively tested.
