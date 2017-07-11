@@ -6,7 +6,7 @@
 
 These prerequisites need to be completed before the source code for DREAM.3D is downloaded.
 
-If you have already fulfilled all of these prerequisites, skip to the [Downloading the Source Code](#downloading_src_code) section.
+If you have already fulfilled all of these prerequisites, skip to the [Procedure](#procedure) section.
 
 <a name="compiler_suite">
 
@@ -28,7 +28,11 @@ To install Git, please visit the [Git website](https://git-scm.com/downloads).
 
 **Note**: During the installation ensure that the "Windows command prompt" can use Git.
 
+<a name="procedure">
+
 ## Procedure ##
+
+</a>
 
 #### Basic Setup ####
 
