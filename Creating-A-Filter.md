@@ -41,7 +41,7 @@ For more information, please visit:
 or
 [Making an SDK (OS X)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(OS-X))
 or
-[Making an SDK (Linux)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Linux))
+[Making an SDK (Linux)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Linux)).
 
 <a name="configure_and_build_dream3d">
 
