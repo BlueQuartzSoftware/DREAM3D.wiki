@@ -54,11 +54,11 @@ DREAM.3D needs to be configured with CMake and compiled on your system so that t
 
 For more information, please visit:
 
-**Windows** - [Configuring and Building DREAM.3D on Windows](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Windows)).
+**Windows** - [Configuring and Building DREAM.3D (Windows)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Windows)).
 
-**Mac OS X** - [Configuring and Building DREAM.3D on Mac OS X](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(OS-X)).
+**Mac OS X** - [Configuring and Building DREAM.3D (OS X)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(OS-X)).
 
-**Linux** - [Configuring and Building DREAM.3D on Linux](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Linux)).
+**Linux** - [Configuring and Building DREAM.3D (Linux)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Linux)).
 
 <a name="creating_a_filter">
 
