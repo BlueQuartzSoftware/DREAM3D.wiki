@@ -4,7 +4,7 @@
 
 </a>
 
-These prerequisites need to be completed before the source code for DREAM.3D is downloaded.
+These prerequisites need to be completed before making a DREAM.3D SDK.
 
 If you have already fulfilled all of these prerequisites, skip to the [Procedure](#procedure) section.
 
