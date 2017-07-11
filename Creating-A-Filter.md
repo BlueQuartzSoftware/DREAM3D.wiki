@@ -36,12 +36,13 @@ For more information, please visit [Downloading the Source Code for DREAM.3D](ht
 
 Developers of DREAM.3D must use the Superbuild build system to install a DREAM.3D SDK.
 
-For more information, please visit
-[Making an SDK (Windows)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Windows))
-or
-[Making an SDK (OS X)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(OS-X))
-or
-[Making an SDK (Linux)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Linux)).
+For more information, please visit:
+
+**Windows** - [Making an SDK (Windows)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Windows)).
+
+**Mac OS X** - [Making an SDK (OS X)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(OS-X)).
+
+**Linux** - [Making an SDK (Linux)](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Making-an-SDK-(Linux)).
 
 <a name="configure_and_build_dream3d">
 
@@ -53,11 +54,11 @@ DREAM.3D needs to be configured with CMake and compiled on your system so that t
 
 For more information, please visit:
 
-**Windows** - [Configuring and Building DREAM.3D on Windows](@ref windows_configure_and_build_dream3d).
+**Windows** - [Configuring and Building DREAM.3D on Windows](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Windows)).
 
-**Mac OS X** - [Configuring and Building DREAM.3D on Mac OS X](@ref osx_configure_and_build_dream3d).
+**Mac OS X** - [Configuring and Building DREAM.3D on Mac OS X](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(OS-X)).
 
-**Linux** - [Configuring and Building DREAM.3D on Linux](@ref linux_configure_and_build_dream3d).
+**Linux** - [Configuring and Building DREAM.3D on Linux](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Configuring-and-Building-DREAM.3D-(Linux)).
 
 <a name="creating_a_filter">
 
