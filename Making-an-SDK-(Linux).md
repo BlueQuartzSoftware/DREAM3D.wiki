@@ -1,3 +1,13 @@
+<a name="compiler_suite">
+
+### Install a Compiler Suite ###
+
+</a>
+
+A compatible compiler needs to be installed on your system to be able to build DREAM.3D.
+
+For more information, please visit [Installing a Compiler Suite](https://github.com/BlueQuartzSoftware/DREAM3D/wiki/Installing-a-Compiler-Suite).
+
 ## Procedure ##
 
 DREAM.3D should compile under GCC 4.8 or newer but Clang 3.8 is used for development.
